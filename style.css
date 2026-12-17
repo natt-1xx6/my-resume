@@ -6,7 +6,7 @@
  
 body {
   border-top: 10px solid #576aa9;
-  font-family: "Open Sans", sans-serif;
+  font-family: "Open Sans", calvino;
   font-weight: 500;
   color: #1a1a1a;
   line-height: 1.25;
@@ -105,18 +105,21 @@ header ul li a {
  
 /* Main */
  
-main {
-  display: flex;
-  gap: 40px;
-  margin: 40px 0 80px;
+display: grid;
+  grid-template-columns: 2fr 1fr;
 }
+
+@media (max-width: 700px) {
+  main {
+    grid-template-columns: 1fr;
+    gap: 24px;
  
 main aside {
   width: 30%;
 }
  
 main article {
-  width: 70%;
+  width: 50%;
 }
  
 /* Footer */
